@@ -6,6 +6,7 @@ import IconPlay from "../assets/play-button.png";
 
 const Banner = () => {
     return (
+        
         <div className="sw-full h-[600px] bg-[image:var(--background-banner)] bg-cover bg-center bg-no-repeat relative">
             <div className="absolute w-full h-full m-0 bg-black/30" />
             <div className="w-full h-full flex items-center justify-center space-x-[30px] p-4 relative z-20">
@@ -44,6 +45,7 @@ const Banner = () => {
                     </div>
                 </div>
             </div>
+            <div className="absolute inset-0 z-10"></div>
         </div>
     )
 }
